@@ -1066,6 +1066,43 @@
       currentYear.textContent = String(new Date().getFullYear());
     }
 
+    /* PLATFORM INTERACTION POLISH */
+    const motionPreference = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+    const platformCards = $(".platform-card");
+    const finePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    if (finePointer && !motionPreference.matches) {
+      platformCards.forEach((card) => {
+        on(card, "pointermove", (event) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--spot-x", (event.clientX - rect.left) + "px");
+          card.style.setProperty("--spot-y", (event.clientY - rect.top) + "px");
+        });
+        on(card, "pointerleave", () => {
+          card.style.setProperty("--spot-x", "50%");
+          card.style.setProperty("--spot-y", "50%");
+        });
+      });
+    }
+    const progressTrack = document.createElement("div");
+    progressTrack.className = "scroll-progress";
+    progressTrack.setAttribute("aria-hidden", "true");
+    const progressBar = document.createElement("span");
+    progressTrack.appendChild(progressBar);
+    document.body.appendChild(progressTrack);
+    let progressTicking = false;
+    const updateScrollProgress = () => {
+      if (progressTicking) return;
+      progressTicking = true;
+      window.requestAnimationFrame(() => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, progress)) + "%";
+        progressTicking = false;
+      });
+    };
+    on(window, "scroll", updateScrollProgress, { passive: true });
+    updateScrollProgress();
+
     /* =======================================================
        20. FINAL INITIALIZATION
        ======================================================= */
