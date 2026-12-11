@@ -5203,3 +5203,222 @@ button, a {
 /* =========================================================
    END SERVICE PACKAGES & PRICING
    ========================================================= */
+
+
+
+/* =========================================================
+   GOMEZ DIGITAL PLATFORM — COMMERCE FOUNDATION
+   ========================================================= */
+.platform-section {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 12% 18%, rgba(255,138,0,0.065), transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,0.012), transparent 65%);
+}
+.platform-glow {
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(90px);
+  opacity: .17;
+  animation: platformDrift 13s ease-in-out infinite alternate;
+}
+.platform-glow-one { top: 8%; right: -170px; background: var(--accent); }
+.platform-glow-two { bottom: 0; left: -190px; background: #a84d00; animation-delay: -6s; }
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 17px;
+}
+.platform-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  grid-column: span 2;
+  min-width: 0;
+  min-height: 300px;
+  padding: 25px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  box-shadow: 0 16px 50px rgba(0,0,0,.13);
+  transition: transform .42s cubic-bezier(.2,.75,.25,1), border-color .35s ease, background .35s ease, box-shadow .35s ease;
+}
+.platform-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  opacity: 0;
+  background: radial-gradient(circle at 85% 12%, rgba(255,138,0,.14), transparent 42%);
+  transition: opacity .4s ease;
+}
+.platform-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(255,138,0,.36);
+  background: linear-gradient(145deg, rgba(255,138,0,.075), rgba(255,255,255,.018));
+  box-shadow: 0 24px 65px rgba(0,0,0,.28), 0 0 34px rgba(255,138,0,.055);
+}
+.platform-card:hover::before { opacity: 1; }
+.platform-card-featured { border-color: rgba(255,138,0,.25); }
+.platform-card-wide {
+  grid-column: span 6;
+  min-height: 245px;
+  background: linear-gradient(110deg, rgba(255,138,0,.075), rgba(255,255,255,.018) 58%);
+}
+.platform-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.platform-index {
+  color: var(--text-muted);
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+.platform-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-muted);
+  font-size: .58rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.platform-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #777;
+}
+.status-live { color: #a8d9ae; }
+.status-live i { background: #65c879; box-shadow: 0 0 12px rgba(101,200,121,.7); }
+.status-building { color: var(--accent-light); }
+.status-building i { background: var(--accent); box-shadow: 0 0 12px rgba(255,138,0,.65); }
+.platform-icon {
+  display: grid;
+  place-items: center;
+  width: 49px;
+  height: 49px;
+  margin: 30px 0 18px;
+  border: 1px solid rgba(255,138,0,.23);
+  border-radius: 15px;
+  background: rgba(255,138,0,.08);
+  color: var(--accent-light);
+  font-size: 1.45rem;
+  transition: transform .45s cubic-bezier(.2,.75,.25,1), background .35s ease;
+}
+.platform-card:hover .platform-icon { transform: translateY(-3px) rotate(-7deg) scale(1.06); background: rgba(255,138,0,.15); }
+.platform-card h3 {
+  margin: 0 0 9px;
+  font-size: 1.28rem;
+  letter-spacing: -.035em;
+}
+.platform-card p {
+  max-width: 470px;
+  margin: 0 0 22px;
+  color: var(--text-muted);
+  font-size: .83rem;
+  line-height: 1.75;
+}
+.platform-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  margin-top: auto;
+  color: var(--accent-light);
+  font-size: .79rem;
+  font-weight: 700;
+}
+.platform-link span { display: inline-block; transition: transform .25s ease; }
+.platform-link:hover span { transform: translate(4px,-3px); }
+.platform-card-orbit {
+  position: absolute;
+  right: -55px;
+  bottom: -95px;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(255,138,0,.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(255,138,0,.018), 0 0 0 46px rgba(255,138,0,.012);
+  animation: orbitPulse 7s ease-in-out infinite;
+}
+.platform-wide-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+}
+.platform-wide-content .platform-icon { margin-top: 23px; }
+.platform-wide-content p { max-width: 600px; margin-bottom: 0; }
+.platform-wide-content .platform-link { flex: 0 0 auto; margin-bottom: 5px; }
+.platform-growth-lines {
+  position: absolute;
+  right: 8%;
+  top: 20px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 135px;
+  opacity: .16;
+  pointer-events: none;
+}
+.platform-growth-lines span {
+  display: block;
+  width: 10px;
+  height: 30%;
+  border-radius: 8px 8px 0 0;
+  background: linear-gradient(180deg, var(--accent-light), transparent);
+  transform-origin: bottom;
+  animation: growthBars 2.8s ease-in-out infinite alternate;
+}
+.platform-growth-lines span:nth-child(2) { height: 48%; animation-delay: -.4s; }
+.platform-growth-lines span:nth-child(3) { height: 39%; animation-delay: -.8s; }
+.platform-growth-lines span:nth-child(4) { height: 68%; animation-delay: -1.2s; }
+.platform-growth-lines span:nth-child(5) { height: 56%; animation-delay: -1.6s; }
+.platform-growth-lines span:nth-child(6) { height: 83%; animation-delay: -2s; }
+.platform-growth-lines span:nth-child(7) { height: 100%; animation-delay: -2.4s; }
+.platform-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  max-width: 850px;
+  margin: 24px auto 0;
+  padding: 17px 20px;
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 15px;
+  background: rgba(255,255,255,.018);
+}
+.platform-note-mark { color: var(--accent); font-size: 1.1rem; }
+.platform-note p { margin: 0; color: var(--text-muted); font-size: .76rem; line-height: 1.7; }
+.platform-note strong { color: var(--text-soft); }
+@keyframes platformDrift { from { transform: translate3d(0,-10px,0) scale(.94); } to { transform: translate3d(-24px,22px,0) scale(1.08); } }
+@keyframes orbitPulse { 0%,100% { transform: scale(.94); opacity: .65; } 50% { transform: scale(1.06); opacity: 1; } }
+@keyframes growthBars { from { transform: scaleY(.72); opacity: .6; } to { transform: scaleY(1); opacity: 1; } }
+@media (max-width: 900px) {
+  .platform-card { grid-column: span 3; }
+  .platform-card-wide { grid-column: span 6; }
+}
+@media (max-width: 650px) {
+  .platform-grid { grid-template-columns: minmax(0,1fr); gap: 13px; }
+  .platform-card, .platform-card-wide { grid-column: auto; min-height: 0; padding: 22px; }
+  .platform-card p { max-width: none; }
+  .platform-wide-content { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .platform-wide-content .platform-link { margin: 0; }
+  .platform-growth-lines { right: 7%; top: 65px; transform: scale(.72); transform-origin: top right; }
+  .platform-note { padding: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .platform-glow, .platform-card-orbit, .platform-growth-lines span { animation: none !important; }
+  .platform-card, .platform-icon, .platform-link span { transition: none !important; }
+  .platform-card:hover { transform: none; }
+}
+/* END GOMEZ DIGITAL PLATFORM */
