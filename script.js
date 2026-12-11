@@ -1066,6 +1066,31 @@
       currentYear.textContent = String(new Date().getFullYear());
     }
 
+    /* DIGITAL STORE CATEGORY FILTERS */
+    const storeFilters = $(".store-filter");
+    const storeProducts = $(".store-product");
+    const storeCount = $(".store-count");
+    storeFilters.forEach((filter) => {
+      on(filter, "click", () => {
+        const category = filter.dataset.storeFilter || "all";
+        storeFilters.forEach((button) => {
+          const active = button === filter;
+          button.classList.toggle("is-active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+        let visible = 0;
+        storeProducts.forEach((product) => {
+          const categories = (product.dataset.storeCategory || "").split(" ");
+          const show = category === "all" || categories.includes(category);
+          product.hidden = !show;
+          if (show) visible += 1;
+        });
+        if (storeCount) {
+          storeCount.textContent = String(visible).padStart(2, "0") + " resources shown";
+        }
+      });
+    });
+
     /* PLATFORM INTERACTION POLISH */
     const motionPreference = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
     const platformCards = $(".platform-card");
