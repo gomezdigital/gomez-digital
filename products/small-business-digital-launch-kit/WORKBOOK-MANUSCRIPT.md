@@ -6,7 +6,7 @@
 **Audience:** Small businesses, solo founders and early-stage side projects  
 **Format goal:** Mobile-readable, printable workbook that can be completed on paper or digitally
 
-> **Editorial note:** This is a reconstructed working manuscript based on the archived Version 2.0 workbook and the Version 4.0 additions documented in the product README. It is not represented as the missing Version 4.0 PDF. Page layout, final page count, arithmetic review, external testing and local compliance review remain outstanding.
+> **Editorial note:** This is a reconstructed working manuscript based on the archived Version 2.0 workbook and the Version 4.0 additions documented in the product README. It is not represented as the missing Version 4.0 PDF. Page layout, final page count, independent second-person arithmetic verification, external testing and local compliance review remain outstanding.
 
 ---
 
@@ -113,11 +113,13 @@ Ask open questions. Do not pitch immediately.
 
 Avoid questions such as “Would you buy my amazing product?” People may agree to be polite. Ask about real past behaviour instead.
 
-| Interview code | Problem described | Exact words or useful insight | Follow-up |
-|---|---|---|---|
-| P01 | | | |
-| P02 | | | |
-| P03 | | | |
+| Interview code | Date / method | Problem described | Useful insight (avoid identifying details) | Follow-up |
+|---|---|---|---|---|
+| P01 | | | | |
+| P02 | | | | |
+| P03 | | | | |
+
+Use participant codes, not names. Do not write down contact details, sensitive personal information or identifiable stories unless genuinely necessary and separately consented to.
 
 **What did I hear more than once?**  
 ________________________________________________________________
@@ -462,7 +464,7 @@ Likes and views can be useful signals, but they are not the same as customers or
 
 Use the same counting rules each week. For example, count each distinct enquiry once, count a quote when it is actually sent, and count an order only after the customer has agreed to buy. An order received is not necessarily an order delivered or paid.
 
-If useful, calculate a simple quote-to-order rate: **orders accepted ÷ quotes sent × 100**. Example with fictional counts: 2 accepted orders from 10 quotes = 20%. If no quotes were sent, do not calculate a rate. Small numbers can change sharply from week to week, so treat the result as a signal, not a prediction.
+If useful, calculate a simple quote-to-order rate for the same reporting period: **orders accepted from those quotes ÷ quotes sent × 100**. Example with fictional counts: 2 accepted orders from 10 quotes sent = 20%. Count an accepted order only when the customer has agreed to the quoted offer; do not count unrelated orders or enquiries. If no quotes were sent, do not calculate a rate. Small numbers can change sharply from week to week, so treat the result as a signal, not a prediction.
 
 Review:
 
