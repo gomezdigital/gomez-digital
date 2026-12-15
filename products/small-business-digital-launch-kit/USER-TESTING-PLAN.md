@@ -1,8 +1,8 @@
 # Launch Kit — External User Testing Plan
 
 **Product:** Gomez Digital Small Business Digital Launch Kit  
-**Current draft:** Version 4.0  
-**Status:** Internal testing preparation — no external sessions or results claimed yet.
+**Current draft:** Version 4.1 manuscript draft  
+**Status:** Preparation only — no external sessions or results claimed yet. Testing begins only after an accessible review copy is produced from the manuscript.
 
 ## Purpose
 
@@ -18,9 +18,21 @@ The test structure adapts public guidance on usability and small-scale material 
 
 These sources provide general research methods; they do not endorse Gomez Digital or this workbook.
 
+## Before recruiting participants
+
+1. Complete editorial review of the Version 4.1 manuscript.
+2. Produce a review PDF and inspect it on a phone and a desktop or printed page.
+3. Confirm that tables, writing spaces, page numbers and headings are readable.
+4. Remove internal notes and any material not intended for participants.
+5. State clearly that the workbook is an educational draft, not professional legal, tax, accounting or financial advice.
+
+Do not send the current Markdown source as if it were a finished workbook.
+
 ## First round
 
 Recruit 3–5 people who are planning a small business or currently operate one. Seek participants who are not already familiar with the workbook. A small sample can reveal usability problems but is not statistically representative.
+
+Participation should be voluntary. Do not pressure friends or potential customers to participate, and do not imply that testing guarantees a job, business success, payment or future product access.
 
 ### Core tasks
 
@@ -34,8 +46,8 @@ Ask participants to think aloud. Give the task, not the answer. Do not point the
 
 ## Session process
 
-1. Explain the purpose, duration, voluntary nature of participation and right to stop.
-2. Ask permission for notes; obtain separate explicit permission before recording.
+1. Explain the purpose, expected duration, voluntary nature of participation and right to stop.
+2. Ask permission to take notes; obtain separate explicit permission before recording.
 3. Ask brief warm-up questions about relevant business experience.
 4. Give realistic tasks and observe without coaching.
 5. Ask neutral debrief questions.
@@ -78,4 +90,4 @@ Do not describe the workbook as commercially ready until:
 
 ## Current state
 
-No external user testing has been completed or verified at the time this plan was added. This file is a preparation plan only.
+The Version 4.1 editable manuscript has been added to the working branch. No review PDF has been produced from this manuscript, and no external user testing has been completed or verified. This file is a preparation plan only.
