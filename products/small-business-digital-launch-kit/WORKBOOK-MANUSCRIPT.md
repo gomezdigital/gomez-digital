@@ -167,7 +167,7 @@ An assumption is something you believe but have not yet verified. A high-risk as
 | They may pay the proposed price | | | | |
 | I can deliver reliably | | | | |
 
-Test the most important uncertain assumption first. Choose a test that produces observable evidence, not just encouraging opinions.
+Use the importance score as a guide: **1 = low consequence if this assumption is wrong; 3 = could meaningfully affect the offer; 5 = the business may be unworkable if it is wrong.** Score the consequence of being wrong, not how confident you feel. Test assumptions with high importance and weak evidence first. Choose a test that produces observable evidence, not just encouraging opinions.
 
 **My next test:** __________________________  
 **What result would support the idea?** __________________________  
@@ -218,7 +218,9 @@ This is a planning worksheet, not a pricing formula. Record direct costs, time a
 | Other direct costs | | | |
 | Allocated overheads | | | |
 
-Include the time required to communicate, prepare, deliver, handle changes and resolve issues. Check comparable alternatives and state clearly whether taxes, delivery or extras are included where relevant.
+Include the time required to communicate, prepare, deliver, handle changes and resolve issues. Separate costs that rise with each sale (variable costs) from costs paid for a period whether or not you make a sale (fixed or periodic overheads). Record owner time separately so it is not accidentally treated as free. Check comparable alternatives and state clearly whether taxes, delivery or extras are included where relevant.
+
+**Keep the categories clear:** A per-sale contribution calculation subtracts the variable costs of that sale. Monthly rent, subscriptions and other fixed overheads are reviewed separately when assessing the whole business. Direct labour may be a variable cost when it is paid or incurred for each unit; unpaid owner time should still be recorded when judging whether the offer is worth doing.
 
 ### Contribution calculation — illustrative method
 
@@ -396,7 +398,7 @@ Weekly questions:
 - Which questions or objections came up repeatedly?
 - How many enquiries became orders—and why did others not proceed?
 
-Limit access, protect records and delete information when it is no longer needed, subject to applicable obligations. Collect only what you need and explain why you need it.
+Limit access, protect records and delete information when it is no longer needed, subject to applicable obligations. Practical steps may include locking your phone or computer, using a strong screen lock, restricting spreadsheet access to the people who need it, avoiding public sharing links and not storing customer details in public posts or open group chats. Collect only what you need and explain why you need it.
 
 ## 15. Design the order-to-delivery process
 
@@ -457,6 +459,10 @@ Likes and views can be useful signals, but they are not the same as customers or
 | Customer issues to resolve | | | |
 | Money received | | | |
 | Costs paid | | | |
+
+Use the same counting rules each week. For example, count each distinct enquiry once, count a quote when it is actually sent, and count an order only after the customer has agreed to buy. An order received is not necessarily an order delivered or paid.
+
+If useful, calculate a simple quote-to-order rate: **orders accepted ÷ quotes sent × 100**. Example with fictional counts: 2 accepted orders from 10 quotes = 20%. If no quotes were sent, do not calculate a rate. Small numbers can change sharply from week to week, so treat the result as a signal, not a prediction.
 
 Review:
 
@@ -521,7 +527,7 @@ Do not buy large quantities of ingredients or equipment based only on compliment
 
 ## 20. Example unit-cost calculation
 
-The following amounts are fictional and exist only to demonstrate arithmetic.
+The following amounts are fictional and exist only to demonstrate arithmetic. The letter **P** is used for Botswana pula in these examples; it does not mean these are current Botswana prices or verified supplier or payment fees. Readers elsewhere should replace the currency and all amounts with locally relevant, verified figures.
 
 | Item | Illustrative amount |
 |---|---:|
@@ -676,16 +682,7 @@ A promise is only credible when it matches real capacity.
 
 ## 28. Fictional case: hypothesis-to-decision summary
 
-For Mma K's fictional bakehouse, the decision is not “launch because people liked the idea.” It is:
-
-1. Narrow the first customer group.
-2. Verify local requirements and actual costs.
-3. Speak to people about their most recent cake-buying experience.
-4. Present a clear sample offer with accurate inclusions and price.
-5. Record genuine enquiries and whether anyone places an order.
-6. Deliver only within verified capacity.
-7. Review actual contribution, time, customer feedback and problems.
-8. Decide whether to continue, change the offer or stop.
+For Mma K's fictional bakehouse, use this short recap to check the decision process: identify a reachable customer group, test the problem through real conversations, verify local requirements and actual costs, present a clear offer, and observe genuine customer behaviour. Before accepting an order, confirm that the product can be made safely and delivered within the stated capacity. Then review actual costs, time, customer feedback and problems before deciding whether to continue, change the offer or stop.
 
 This is an example of a disciplined learning loop, not proof that the fictional business would succeed.
 
