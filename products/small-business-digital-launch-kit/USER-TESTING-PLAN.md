@@ -20,13 +20,14 @@ These sources provide general research methods; they do not endorse Gomez Digita
 
 ## Before recruiting participants
 
-1. Complete editorial review of the Version 4.1 manuscript.
-2. Produce a review PDF and inspect it on a phone and a desktop or printed page.
-3. Confirm that tables, writing spaces, page numbers and headings are readable.
-4. Remove internal notes and any material not intended for participants.
-5. State clearly that the workbook is an educational draft, not professional legal, tax, accounting or financial advice.
+1. Editorial review of the Version 4.1 manuscript and second QA pass are complete for layout preparation.
+2. A 17-page review PDF has been generated from the manuscript and is marked **REVIEW DRAFT — NOT FOR SALE**.
+3. The owner reports that the PDF pages display properly on a Samsung phone. This is a user-reported mobile check, not an independent device audit.
+4. Desktop or printed-page inspection remains outstanding. Check tables, writing spaces, page breaks, page numbers and headings before treating layout review as complete.
+5. Confirm that internal notes and material not intended for participants are removed.
+6. State clearly that the workbook is an educational draft, not professional legal, tax, accounting or financial advice.
 
-Do not send the current Markdown source as if it were a finished workbook.
+Do not send the Markdown source as if it were a finished workbook. Share only the review PDF, and tell participants it is an unfinished draft.
 
 ## First round
 
@@ -90,4 +91,10 @@ Do not describe the workbook as commercially ready until:
 
 ## Current state
 
-The Version 4.1 editable manuscript has been added to the working branch. No review PDF has been produced from this manuscript, and no external user testing has been completed or verified. This file is a preparation plan only.
+- Version 4.1 editable manuscript: available on the working branch.
+- Review PDF: generated as a 17-page review draft; not approved for sale.
+- Mobile display: owner reports that the pages display properly on a Samsung phone.
+- Desktop / print inspection: not yet completed.
+- External user testing: not started; no participants or results are claimed.
+
+This file remains a preparation plan. The next action is to recruit 3–5 voluntary readers and run the first qualitative usability round. Desktop inspection should be completed when a desktop or printed page is available.
