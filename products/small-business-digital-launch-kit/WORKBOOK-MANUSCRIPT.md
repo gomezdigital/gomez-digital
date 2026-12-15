@@ -631,7 +631,7 @@ Before each conversation:
 - Avoid leading questions and avoid arguing with the participant.
 - Do not request passwords, account access, sensitive financial details or unrelated personal information.
 - Use participant codes in notes.
-- Store notes securely and keep only what is necessary.
+- Lock the device used for notes, restrict spreadsheet access to people who need it, avoid public sharing links and do not place customer details in public posts or open group chats. Keep only what is necessary and delete notes when no longer needed, subject to applicable recordkeeping obligations.
 - Do not publish identifiable quotes or testimonials without separate permission.
 
 **Neutral question rewrite**
