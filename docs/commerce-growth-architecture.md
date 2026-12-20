@@ -21,11 +21,11 @@ The goal is to grow one connected digital business ecosystem that helps business
 6. **Verify before activation.** Test customer journeys, eligibility, permissions, product rights, payment settlement, delivery and support before accepting money or publishing partner offers.
 7. **Build incrementally.** Work on a feature branch, inspect diffs, validate changes and merge only after review. Keep the production branch stable.
 
-## 2. The six divisions
+## 2. The two current divisions
 
-The website's ecosystem section and this document use the same six-division structure.
+The website's ecosystem section and this document use the same two-division focus. Affiliate marketing is reserved as a later expansion and is not currently an active division.
 
-### Division 01 — Digital Studio
+### Division 01 — Digital Services
 
 **Purpose:** The core client-services business.
 
@@ -41,7 +41,7 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Current status:** ACTIVE as the core service division. Individual service availability, delivery scope, pricing and capacity must still be confirmed with the business before quoting a client.
 
-### Division 02 — AI Solutions
+### Digital Services — AI and Automation
 
 **Purpose:** Help clients apply AI and automation to useful business tasks.
 
@@ -57,7 +57,7 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Current status:** BUILDING. The current tools use browser-based demonstration logic and are not connected to an external AI API. Do not describe them as production AI services until a provider, secure server-side integration, usage limits, privacy handling and error paths are implemented and tested.
 
-### Division 03 — Digital Marketplace
+### Division 02 — Digital Products
 
 **Purpose:** Present and distribute digital resources with clear ownership, terms and delivery.
 
@@ -74,7 +74,7 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Release gate:** Complete and quality-check the product; publish exact contents, format, licence, price and currency, refund/support terms; verify a suitable Botswana-compatible checkout and payout route; test successful and failed payment, refund and delivery before accepting orders.
 
-### Division 04 — Affiliate Hub
+### Future expansion — Affiliate Marketing
 
 **Purpose:** Recommend useful third-party products and services and earn commissions where the relevant programme permits it.
 
@@ -91,7 +91,7 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Release gate:** Verify each programme's current terms, Botswana eligibility, age and identity rules, traffic restrictions, commission attribution, refund reversals, payout method and minimum threshold. Apply and receive approval before publishing affiliate links. Disclose material connections clearly beside recommendations. Never imply Gomez Digital owns or created a third-party product unless that is true.
 
-### Division 05 — Earn & Learn
+### Future expansion — Learning Resources
 
 **Purpose:** Help people develop practical digital skills and understand legitimate ways to build experience and income.
 
@@ -108,7 +108,7 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Release gate:** Publish genuinely useful learning material, identify prerequisites and costs, distinguish education from paid programmes, and verify any earning opportunity before recommending it. Do not promise income or imply that participation guarantees work. Respect age restrictions; never advise users to misstate their age or identity. Where a programme requires a parent or guardian, state that requirement.
 
-### Division 06 — Partner Network
+### Future expansion — Partner Network
 
 **Purpose:** Connect suitable clients and projects with vetted independent digital specialists and collaborators.
 
@@ -125,16 +125,16 @@ The website's ecosystem section and this document use the same six-division stru
 
 **Release gate:** Define partner criteria, identity and portfolio checks, service standards, client consent, referral terms, conflict handling and payment responsibilities before listing partners or promising project allocation. Start with a manually reviewed referral process rather than building a custom marketplace prematurely.
 
-## 3. How the divisions work together
+## 3. How the two divisions work together
 
-The six divisions are connected, not isolated:
+The two current divisions are connected, not isolated:
 
-- **Digital Studio** attracts and serves clients with immediate website and digital-service needs.
-- **AI Solutions** adds practical automation and AI capability to those services and to the wider ecosystem.
-- **Digital Marketplace** turns validated Gomez Digital expertise into reusable products.
-- **Affiliate Hub** helps users discover third-party tools that genuinely fit their needs and may create disclosed commission revenue.
-- **Earn & Learn** builds skills, trust and an informed audience through accessible education.
-- **Partner Network** helps deliver projects that require skills or capacity beyond the core team.
+- **Digital Services** attracts and serves clients with website, AI, automation, branding and digital-growth needs.
+- AI and automation are part of the Digital Services offer, not a separate active division.
+- **Digital Products** turns validated Gomez Digital expertise into reusable workbooks, ebooks, templates and toolkits.
+- **Affiliate Marketing** may later help users discover third-party tools through clearly disclosed, approved referral relationships.
+- Educational resources may be included within Digital Products where they provide practical value.
+- External collaborators may be engaged for suitable projects after partner checks and clear agreements.
 
 A person may discover Gomez Digital through a free lesson, use a planning tool, request a website, buy an original guide or apply to collaborate. Each journey should have a clear next step without forcing users into unrelated offers.
 
