@@ -1,8 +1,8 @@
 # Launch Kit — External User Testing Plan
 
 **Product:** Gomez Digital Small Business Digital Launch Kit  
-**Current draft:** Version 4.0  
-**Status:** Internal testing preparation — no external sessions or results claimed yet.
+**Current draft:** Version 4.1 manuscript draft  
+**Status:** Preparation only — no external sessions or results claimed yet. Testing begins only after an accessible review copy is produced from the manuscript.
 
 ## Purpose
 
@@ -18,9 +18,22 @@ The test structure adapts public guidance on usability and small-scale material 
 
 These sources provide general research methods; they do not endorse Gomez Digital or this workbook.
 
+## Before recruiting participants
+
+1. Editorial review of the Version 4.1 manuscript and second QA pass are complete for layout preparation.
+2. A 17-page review PDF has been generated from the manuscript and is marked **REVIEW DRAFT — NOT FOR SALE**.
+3. The owner reports that the PDF pages display properly on a Samsung phone. This is a user-reported mobile check, not an independent device audit.
+4. Desktop or printed-page inspection remains outstanding. Check tables, writing spaces, page breaks, page numbers and headings before treating layout review as complete.
+5. Confirm that internal notes and material not intended for participants are removed.
+6. State clearly that the workbook is an educational draft, not professional legal, tax, accounting or financial advice.
+
+Do not send the Markdown source as if it were a finished workbook. Share only the review PDF, and tell participants it is an unfinished draft.
+
 ## First round
 
 Recruit 3–5 people who are planning a small business or currently operate one. Seek participants who are not already familiar with the workbook. A small sample can reveal usability problems but is not statistically representative.
+
+Participation should be voluntary. Do not pressure friends or potential customers to participate, and do not imply that testing guarantees a job, business success, payment or future product access.
 
 ### Core tasks
 
@@ -34,8 +47,8 @@ Ask participants to think aloud. Give the task, not the answer. Do not point the
 
 ## Session process
 
-1. Explain the purpose, duration, voluntary nature of participation and right to stop.
-2. Ask permission for notes; obtain separate explicit permission before recording.
+1. Explain the purpose, expected duration, voluntary nature of participation and right to stop.
+2. Ask permission to take notes; obtain separate explicit permission before recording.
 3. Ask brief warm-up questions about relevant business experience.
 4. Give realistic tasks and observe without coaching.
 5. Ask neutral debrief questions.
@@ -78,4 +91,10 @@ Do not describe the workbook as commercially ready until:
 
 ## Current state
 
-No external user testing has been completed or verified at the time this plan was added. This file is a preparation plan only.
+- Version 4.1 editable manuscript: available on the working branch.
+- Review PDF: generated as a 17-page review draft; not approved for sale.
+- Mobile display: owner reports that the pages display properly on a Samsung phone.
+- Desktop / print inspection: not yet completed.
+- External user testing: not started; no participants or results are claimed.
+
+This file remains a preparation plan. The next action is to recruit 3–5 voluntary readers and run the first qualitative usability round. Desktop inspection should be completed when a desktop or printed page is available.

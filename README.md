@@ -2,166 +2,38 @@
 
 ### Digital Experiences That Move.
 
-Gomez Digital is a modern digital studio website focused on web experiences, AI-powered solutions, automation, branding and digital growth.
+Gomez Digital is an international digital solutions and commerce ecosystem focused on two connected divisions:
 
----
+1. **Digital Services** — websites and landing pages, practical AI solutions, business automation, branding and digital growth.
+2. **Digital Products** — original small-business launch resources, ebooks, editable templates, AI prompt collections and business toolkits.
 
-## 🚀 Project Overview
+Affiliate marketing is a possible future expansion. It is not currently presented as an active division or live source of income.
 
-Gomez Digital is designed as the digital home of the Gomez Digital agency.
+## Website and repository
 
-The website communicates three main service areas:
+- Live website: https://gomezdigital.github.io/gomez-digital/
+- Repository: https://github.com/gomezdigital/gomez-digital
+- Current working branch: `gomez-digital-2.0-foundation`
+- Production branch: `main`
 
-- Web Experiences
-- AI & Automation
-- Brand & Growth
+## Current product status
 
-It also includes an interactive AI Studio, selected work section, project process, FAQ and contact system.
+The Small Business Digital Launch Kit Version 4.1 is an editable working manuscript reconstructed from earlier product material and documented additions. It is not a finished commercial PDF and is not approved for sale.
 
----
+Before release, Gomez Digital must complete editorial and layout checks, external reader testing, final product files, licensing and terms, payment/payout verification, and end-to-end checkout and delivery tests.
 
-## ✨ Features
+## Technology
 
-### Design
+- HTML5, CSS3 and vanilla JavaScript
+- GitHub Pages hosting
+- Responsive, mobile-first presentation
+- Browser-based AI idea tools (demonstrations only; not connected to a production AI provider)
 
-- Premium dark interface
-- Warm orange/gold accent system
-- Responsive layout
-- Glassmorphism elements
-- Modern typography
-- Animated backgrounds
-- Interactive cards
-- Mobile-first design
+## Operating principles
 
-### Navigation
-
-- Responsive desktop navigation
-- Mobile hamburger menu
-- Active section highlighting
-- Smooth scrolling
-- Sticky navigation
-- Scroll-based header effect
-
-### Hero Section
-
-- Gomez Digital branding
-- Main agency statement
-- Primary CTA
-- Secondary CTA
-- Interactive digital dashboard visual
-- Floating information cards
-- Animated data bars
-
-### Services
-
-Three main service categories:
-
-1. Web Experiences
-2. AI & Automation
-3. Brand & Growth
-
----
-
-## 🤖 Gomez AI Studio
-
-The website includes a client-facing AI Studio interface.
-
-Current tools:
-
-### 01 — Business Name Generator
-
-Generates creative business-name directions based on a user idea.
-
-### 02 — Website Concept Builder
-
-Creates a starting website structure and visual direction.
-
-### 03 — Content Spark
-
-Provides content ideas based on a selected niche.
-
-### 04 — AI Roadmap
-
-Identifies potential areas where AI and automation could help a business.
-
-> Note: These tools currently run as browser-based demo logic. They are not connected to an external AI API.
-
----
-
-## 🎨 Our Work
-
-The website includes showcase sections for:
-
-- Business Websites
-- Landing Pages
-- Website Redesigns
-
-These can later be replaced with real Gomez Digital client projects.
-
----
-
-## 🔄 Process
-
-The agency process is presented as:
-
-1. Discover
-2. Design
-3. Build
-4. Launch
-
----
-
-## 📱 Responsive Design
-
-The website is designed to work across:
-
-- Mobile phones
-- Tablets
-- Laptops
-- Desktop monitors
-
-Special mobile optimizations are included for navigation, cards, typography, spacing and contact actions.
-
----
-
-## ♿ Accessibility
-
-The project includes:
-
-- Semantic HTML
-- ARIA labels
-- Keyboard-friendly controls
-- Visible focus states
-- Reduced-motion support
-- Accessible FAQ states
-- Accessible modal states
-
----
-
-## ⚡ Performance
-
-The project is intentionally lightweight.
-
-There are no large JavaScript frameworks.
-
-The main stack is:
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-
-External dependency:
-
-- Google Fonts
-
----
-
-## 📁 Project Structure
-
-```text
-gomez-digital/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+- Preserve the existing website and working services.
+- Reuse existing platforms before building replacements.
+- Prefer free or low-cost tools; purchase only when the value is clear.
+- Label planned and developing features honestly.
+- Test customer journeys before publishing or accepting payment.
+- Protect customer information and avoid unsupported income or performance claims.

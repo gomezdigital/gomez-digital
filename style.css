@@ -5233,6 +5233,12 @@ button, a {
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 17px;
 }
+.platform-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 980px;
+  margin-inline: auto;
+}
+.platform-grid-two .platform-card { grid-column: auto; }
 .platform-card {
   position: relative;
   display: flex;
@@ -5408,7 +5414,8 @@ button, a {
   .platform-card-wide { grid-column: span 6; }
 }
 @media (max-width: 650px) {
-  .platform-grid { grid-template-columns: minmax(0,1fr); gap: 13px; }
+  .platform-grid,
+  .platform-grid-two { grid-template-columns: minmax(0,1fr); gap: 13px; }
   .platform-card, .platform-card-wide { grid-column: auto; min-height: 0; padding: 22px; }
   .platform-card p { max-width: none; }
   .platform-wide-content { align-items: flex-start; flex-direction: column; gap: 18px; }
