@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: website-quality-\${{ github.workflow }}-\${{ github.ref }}
+  group: website-quality-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
