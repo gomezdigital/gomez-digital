@@ -15,7 +15,7 @@ The goal is to grow one connected digital business ecosystem that helps business
 
 1. **Reuse before rebuilding.** Inspect and integrate existing platforms, services, tools and working code before proposing custom replacements.
 2. **Preserve working foundations.** Keep the existing brand identity, portfolio, service pages, SEO, contact routes, responsive design and useful tools unless a verified reason requires a change.
-3. **One central ecosystem.** The six divisions belong to the existing Gomez Digital brand and website; they are not six separate businesses or websites.
+3. **One central ecosystem.** Gomez Digital has two active divisions within one brand and website: Digital Services and Digital Products. They are not separate businesses or websites. Affiliate marketing is a possible later expansion; learning resources and partner collaboration are supporting initiatives, not additional active divisions.
 4. **Free-first and budget-aware.** Prefer reliable free tiers and existing services. No paid domain, subscription, course, advertising or infrastructure purchase is assumed.
 5. **Honest availability labels.** Planned, demo and building features must not be represented as live customer services.
 6. **Verify before activation.** Test customer journeys, eligibility, permissions, product rights, payment settlement, delivery and support before accepting money or publishing partner offers.
@@ -91,7 +91,7 @@ The website's ecosystem section and this document use the same two-division focu
 
 **Release gate:** Verify each programme's current terms, Botswana eligibility, age and identity rules, traffic restrictions, commission attribution, refund reversals, payout method and minimum threshold. Apply and receive approval before publishing affiliate links. Disclose material connections clearly beside recommendations. Never imply Gomez Digital owns or created a third-party product unless that is true.
 
-### Future expansion — Learning Resources
+### Supporting initiative — Learning Resources
 
 **Purpose:** Help people develop practical digital skills and understand legitimate ways to build experience and income.
 
@@ -108,7 +108,7 @@ The website's ecosystem section and this document use the same two-division focu
 
 **Release gate:** Publish genuinely useful learning material, identify prerequisites and costs, distinguish education from paid programmes, and verify any earning opportunity before recommending it. Do not promise income or imply that participation guarantees work. Respect age restrictions; never advise users to misstate their age or identity. Where a programme requires a parent or guardian, state that requirement.
 
-### Future expansion — Partner Network
+### Supporting capability — Partner Collaboration
 
 **Purpose:** Connect suitable clients and projects with vetted independent digital specialists and collaborators.
 
@@ -132,9 +132,9 @@ The two current divisions are connected, not isolated:
 - **Digital Services** attracts and serves clients with website, AI, automation, branding and digital-growth needs.
 - AI and automation are part of the Digital Services offer, not a separate active division.
 - **Digital Products** turns validated Gomez Digital expertise into reusable workbooks, ebooks, templates and toolkits.
-- **Affiliate Marketing** may later help users discover third-party tools through clearly disclosed, approved referral relationships.
-- Educational resources may be included within Digital Products where they provide practical value.
-- External collaborators may be engaged for suitable projects after partner checks and clear agreements.
+- **Affiliate Marketing** is a possible future expansion, subject to programme approval, eligibility and clear disclosures; it is not an active division or current revenue stream.
+- Learning resources support the two divisions: practical educational material may be published free or included in Digital Products where it adds value. They are not a separate division or member platform.
+- Partner collaboration supports delivery of suitable Digital Services projects through individually reviewed specialists and clear agreements. It is not a live directory, marketplace or separate division.
 
 A person may discover Gomez Digital through a free lesson, use a planning tool, request a website, buy an original guide or apply to collaborate. Each journey should have a clear next step without forcing users into unrelated offers.
 
@@ -190,7 +190,7 @@ All code changes should follow this sequence:
 ### Stage A — Foundation and audit
 - Preserve the existing website and customer journeys.
 - Audit the actual repository, pages, tools, integrations and deployment.
-- Align the site and documentation to this six-division architecture.
+- Keep the site and documentation aligned to the two active divisions: Digital Services and Digital Products; describe affiliate marketing only as a possible future expansion, with learning and partner collaboration as supporting initiatives.
 - Establish branch-based, incremental change and verification.
 
 ### Stage B — Core experience
@@ -206,10 +206,10 @@ All code changes should follow this sequence:
 - Test orders, failed payments, refunds, support and delivery end-to-end.
 
 ### Stage D — Audience and partner growth
-- Publish useful free learning resources.
-- Verify affiliate programmes individually and publish approved offers with disclosures.
-- Establish a manually reviewed partner referral process.
-- Measure real user interest and operational workload before automating.
+- Publish useful free learning resources that support the two active divisions.
+- Verify affiliate programmes individually before considering approved, clearly disclosed offers.
+- Establish a manually reviewed partner referral process only when suitable projects require it.
+- Measure real user interest and operational workload before activating or automating any expansion.
 
 ### Stage E — Scale only when validated
 - Add member accounts, dashboards, custom AI tools or a transaction marketplace only when user demand and revenue justify the complexity and ongoing cost.
@@ -226,12 +226,12 @@ This snapshot describes the repository inspection for the current development wo
 | AI Studio interface | Present; browser-based demonstration logic |
 | Digital Store catalogue | Present; includes planned entries |
 | Small Business Digital Launch Kit | Early tester edition; not commercially released |
-| Affiliate Hub | No live approved affiliate system verified |
-| Earn & Learn | No structured learning platform verified |
-| Partner Network | No vetted directory or matching system verified |
+| Affiliate-related features | No live approved affiliate system verified; future expansion only |
+| Learning resources | No structured learning platform verified; supporting initiative only |
+| Partner collaboration | No vetted directory or matching system verified; supporting capability only |
 | Payment checkout and automated product delivery | Not verified as implemented |
 | Secure member accounts/dashboard | Not verified as implemented |
 
-**Current website work:** The six-division ecosystem section has been added to `index.html` on the `gomez-digital-2.0-foundation` feature branch. The production `main` branch has not been changed by that commit.
+**Current website work:** The two-division ecosystem section (Digital Services and Digital Products) is present in `index.html` on the `gomez-digital-2.0-foundation` feature branch. The production `main` branch has not been changed by that work.
 
 **Architecture status:** This document defines the intended structure and release safeguards. It is a plan, not evidence that planned integrations or services are live.
